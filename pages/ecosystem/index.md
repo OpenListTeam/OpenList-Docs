@@ -102,35 +102,52 @@ If you have a new project that is not listed here, you can submit it through [Is
 如果您有新的项目没有在此列出，可以通过 [Issues](https://github.com/OpenListTeam/OpenList-Docs/issues) 或 [Pull Request](https://github.com/OpenListTeam/OpenList-Docs/pulls) 提交。
 ::::
 
-### [sbwml/luci-app-openlist ↗](https://github.com/sbwml/luci-app-openlist)
+---
+
+### [FlintyLemming/openlist-web ↗](https://github.com/FlintyLemming/openlist-web)
 
 ::: en
-Provides LuCI support for OpenList, suitable for OpenWRT-based router systems.
+A lightweight and completely new unofficial web frontend for OpenList, built with SolidJS + Vite + TypeScript, providing a user-friendly interface for managing and accessing OpenList file servers.
 
 Free and Open Source Software licensed under the MIT license.
 :::
-::::
 
 ::: zh-CN
-为 OpenList 提供 LuCI 支持，适用于基于 OpenWRT 的路由器系统。
+非官方的 OpenList 的 Web 全新轻量前端，采用 SolidJS + Vite + TypeScript 构建，提供用户友好的界面用于管理和访问 OpenList 文件服务器。
 
 自由开源软件，MIT 协议
 :::
 
 ---
 
-### [giturass/openlist_termux ↗](https://github.com/giturass/openlist_termux/)
+### [yucen-z/Oplayer ↗](https://github.com/yucen-z/Oplayer)
 
 ::: en
-OpenList management script for Termux, used for convenient installation, updating, and management of OpenList in the Android Termux environment.
+A media player application for HarmonyOS NEXT with built-in OpenList support.
+
+Free and Open Source Software licensed under the AGPLv3 license.
+:::
+
+::: zh-CN
+适用于 HarmonyOS NEXT 的媒体播放器应用，内置 OpenList 支持。
+
+自由开源软件，AGPLv3 协议
+:::
+
+---
+
+### [sbwml/luci-app-openlist2 ↗](https://github.com/sbwml/luci-app-openlist2)
+
+::: en
+Provides LuCI support for OpenList, suitable for OpenWRT-based router systems.
 
 Free and Open Source Software licensed under the MIT license.
 :::
 
 ::: zh-CN
-Termux 下的 OpenList 管理脚本，用于在 Android Termux 环境中便捷安装、更新和管理 OpenList.
+为 OpenList 提供 LuCI 支持，适用于基于 OpenWRT 的路由器系统。
 
-自由开源软件，MIT协议
+自由开源软件，MIT 协议
 :::
 
 ---
@@ -146,7 +163,7 @@ Free and Open Source Software licensed under the MIT license.
 ::: zh-CN
 一个用于管理 OpenList 的跨平台交互式 Shell 脚本，支持 Linux、macOS、Windows (WSL) 和 Android Termux。
 
-自由开源软件，MIT协议
+自由开源软件，MIT 协议
 :::
 
 ---
@@ -258,7 +275,7 @@ Free and Open Source Software licensed under the LGPL-2.1 license.
 ::: zh-CN
 一个高性能的 Python SDK，用于与 OpenList/AList 服务轻松交互。同时支持异步和同步 API，并提供完善的类型注解！
 
-自由开源软件，LGPL-2.1协议
+自由开源软件，LGPL-2.1 协议
 :::
 
 ---
@@ -292,39 +309,23 @@ Free and Open Source Software licensed under the GPLv3 license.
 ::: zh-CN
 一个用于将 OpenList 文件列表转换为 STRM 流媒体文件的全栈应用（原为 openlist-strm 项目）
 
-自由开源软件，GPLv3协议
+自由开源软件，GPLv3 协议
 :::
 
 ---
 
-### [li-peifeng/iNoi ↗](https://github.com/li-peifeng/iNoi)
+### [907739769/OSR ↗](https://github.com/907739769/OSR/)
 
 ::: en
-An open-source fork of OpenList focusing on stability.
-
-Free and Open Source Software licensed under the AGPLv3 license.
-:::
-
-::: zh-CN
-一个 OpenList 的开源分支，以追求稳定为主
-
-自由开源软件，AGPLv3协议
-:::
-
----
-
-### [907739769/OpenList-strm-RuoYi ↗](https://github.com/907739769/OpenList-strm-RuoYi/)
-
-::: en
-An improved version of OpenList Strm based on RuoYi framework.
+A media library application for viewing resources mounted from OpenList (originally the OpenList-strm-RuoYi project).
 
 Free and Open Source Software licensed under the MIT license.
 :::
 
 ::: zh-CN
-基于RuoYi框架升级的OpenList Strm 应用
+可作为影视库查看挂载 OpenList 的资源（原 OpenList-strm-RuoYi 项目）
 
-自由开源软件，MIT协议
+自由开源软件，MIT 协议
 :::
 
 ---
@@ -340,7 +341,7 @@ Free and Open Source Software licensed under the AGPLv3 license.
 ::: zh-CN
 QNAP OpenList | OpenList的第三方开源qpkg版本。
 
-自由开源软件，AGPLv3协议
+自由开源软件，AGPLv3 协议
 :::
 
 ---
@@ -356,7 +357,8 @@ Free and Open Source Software licensed under the MIT license.
 ::: zh-CN
 实现了 OpenList API 的 Python 客户端。
 
-自由开源软件，MIT协议
+自由开源软件，MIT 协议
+:::
 
 ---
 
@@ -373,6 +375,24 @@ OpenList 专用 CDN 预热工具。搭配 EdgeOne/ESA 回源跟随重定向，�
 
 自由开源软件，MPLv2协议
 :::
+
+---
+
+### [Volundio/astrbot_plugin_openlist_bot ↗](https://github.com/Volundio/astrbot_plugin_openlist_bot)
+
+::: en
+An unofficial Astrbot plugin for interacting with OpenList.
+
+Free and Open Source Software licensed under the AGPLv3 license.
+:::
+
+::: zh-CN
+Astrbot 的一个非官方 OpenList 插件。
+
+自由开源软件，AGPLv3 协议
+:::
+
+---
 
 ### [MY QNAP's OpenList ↗](https://www.myqnap.org/product/openlist/)
 
