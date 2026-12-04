@@ -143,7 +143,6 @@ Provides LuCI support for OpenList, suitable for OpenWRT-based router systems.
 
 Free and Open Source Software licensed under the MIT license.
 :::
-::::
 
 ::: zh-CN
 为 OpenList 提供 LuCI 支持，适用于基于 OpenWRT 的路由器系统。
