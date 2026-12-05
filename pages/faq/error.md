@@ -243,12 +243,16 @@ This article will collect some error codes that may occur during the use of Open
 ::: en
 **Q**：Too many unsuccessful sign-in attempts have been made using an incorrect username or password, Try again later.
 
-**A**：If you enter the wrong password for 6 consecutive logins, it will be locked, and you can reset it by restarting OpenList.
+**A**：OpenList counts failed logins per client IP and locks the IP after **5** consecutive failures. The lock lasts **5 minutes**, counted from the last failed attempt. The counter is kept in process memory (`model.LoginCache` in `internal/model/user.go`), so **restarting OpenList clears it immediately**.
+
+Note that every login response is HTTP `200` — the result code is in the JSON body (`401` wrong credentials, `429` locked). Monitoring by HTTP status alone will not see the lock.
 :::
 ::: zh-CN
-**Q**：Too many unsuccessful sign-in attempts have been made using an incorrect username or password, Try again later.
+**Q**：Too many unsuccessful sign-in attempts have been made using an incorrect username or password, Try again later. （**登录失败次数过多被临时锁定**）
 
-**A**：连续登录输入6次密码错误就会锁定，重启OpenList即可重置。
+**A**：OpenList 按客户端 IP 计数，连续失败 **5** 次后锁定该 IP，锁定时长 **5 分钟**（从最后一次失败起算）。计数保存在进程内存中（`internal/model/user.go` 的 `model.LoginCache`），因此**重启 OpenList 会立即解锁**。
+
+另外要注意：所有登录响应都是 HTTP `200`，结果码在 JSON body 里（`401` 凭据错误、`429` 已锁定），只按 HTTP 状态码做监控看不到锁定。
 :::
 
 ---
