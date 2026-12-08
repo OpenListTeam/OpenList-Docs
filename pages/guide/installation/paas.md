@@ -99,6 +99,20 @@ Local Storage|-|持久卷
 
 ![](/img/guide/installation/clawcloud-01.png)
 
+## Weeny Cloud { lang="en" }
+
+## Weeny Cloud { lang="zh-CN" }
+
+::: en
+Deploy OpenList to a Weeny Cloud VM with persistent storage and private HTTPS. After deployment, open the URL to complete the OpenList setup wizard.
+:::
+
+::: zh-CN
+在 Weeny Cloud 虚拟机上一键部署 OpenList，使用持久化存储和私有 HTTPS。部署后，打开访问地址并完成 OpenList 初始化向导。
+:::
+
+[![Deploy OpenList on Weeny Cloud](/img/guide/installation/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/openlist)
+
 <!--
 ::: en
 N/A
