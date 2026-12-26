@@ -37,13 +37,11 @@ token_online#appId
 
 Steps to obtain them:
 
-1. Log in to the China Unicom App on your phone and open the cloud disk page once.
-2. Capture the App's HTTPS traffic with a packet capture tool (such as mitmproxy, Charles or HttpCanary; only capture your own traffic and install the CA certificate as the tool requires).
-3. Find the `POST /mobileService/onLine.htm` request — the host is `loginxhm.10010.com` on most versions (some App versions use `loginxx.10010.com`).
-4. In the request form data (Form Data / request body), copy:
-   - `token_online`
-   - `appId`
-5. Join them with `#` as `token_online#appId`; this is the value for the **Token** field.
+1. **Open your packet capture tool.** Configure it to capture the App's HTTPS traffic (such as mitmproxy, Charles or HttpCanary; only capture your own traffic and install the CA certificate as the tool requires).
+2. **Log in to the China Unicom App.** Open the China Unicom App on your phone and log in, then open the cloud disk page once.
+3. **Locate the target request.** Find the `POST /mobileService/onLine.htm` request — the host is `loginxhm.10010.com` on most versions (some App versions use `loginxx.10010.com`).
+4. **Copy the required parameters.** In the request's **Form Data**, copy `token_online` and `appId` separately.
+5. **Join and fill in.** Join them as `token_online#appId` and fill the result in the **Token** field.
 :::
 
 ::: zh-CN
@@ -55,15 +53,13 @@ Steps to obtain them:
 token_online#appId
 ```
 
-获取步骤：
+操作步骤：
 
-1. 在手机上登录中国联通 App，并打开一次云盘页面
-2. 用抓包工具抓取 App 的 HTTPS 请求（如 mitmproxy、Charles、HttpCanary 等；请只抓自己的流量，并按工具要求安装证书）
-3. 找到 `POST /mobileService/onLine.htm` 请求，大多数版本域名为 `loginxhm.10010.com`（部分 App 版本为 `loginxx.10010.com`）
-4. 在请求表单（Form Data / 请求体）中复制以下两个字段：
-   - `token_online`
-   - `appId`
-5. 用 `#` 拼接成 `token_online#appId`，填入 **令牌（Token）** 一栏
+1. **开启抓包工具**：打开并配置好抓包工具（如 mitmproxy、Charles、HttpCanary 等），准备抓取 App 的 HTTPS 请求；请只抓自己的流量，并按工具要求安装证书
+2. **登录中国联通 App**：在手机上打开并正常登录「中国联通」App，再打开一次云盘页面
+3. **定位目标请求**：找到 `POST /mobileService/onLine.htm` 请求，大多数版本域名为 `loginxhm.10010.com`（部分 App 版本为 `loginxx.10010.com`）
+4. **复制所需参数**：在该请求的 **Form Data** 中，分别复制 `token_online` 和 `appId`
+5. **拼接并填入**：按 `token_online#appId` 拼接，填入 **令牌（Token）** 一栏
 :::
 
 ::: tip
